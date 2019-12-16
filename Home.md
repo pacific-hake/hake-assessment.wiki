@@ -1,6 +1,6 @@
 Welcome to the hake-assessment wiki!
 
-Here's the fastest way to upgrade R and all it's packages. R is updated frequently!
+**Here's the fastest way to upgrade R and all it's packages. R is updated frequently**
 
 My R is installed in **C:\R**
 
