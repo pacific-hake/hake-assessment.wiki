@@ -1,6 +1,6 @@
 **Here's the fastest way to upgrade R and all it's packages. R is updated frequently**
 
-My R is installed in **C:\R**
+Assuming your R distribution is installed in **C:\R**
 
 Make a copy somewhere outside your R directory of your **C:\R\etc\Rprofile.site** file
 
