@@ -4,11 +4,11 @@ Assuming your R distribution is installed in **C:\R**
 
 Make a copy somewhere outside your R directory of your **C:\R\etc\Rprofile.site** file
 
-Rename **C:\R\library** to **C:\library-old**
+Rename **C:\R\library** to **C:\R\library-old**
 
 Install new version of R over the old one (no need to remove old version if in the same path)
 
-Copy everything in **C:\R\library-old** into the new **C:\R\library**
+Copy everything in **C:\R\library-old** into the new **C:\R\library**, skipping same-name directories
 
 Delete **C:\R\library-old**
 
