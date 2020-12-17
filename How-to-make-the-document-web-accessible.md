@@ -8,12 +8,10 @@
 
 ## Data syntax that will allow correct table tagging in the Adobe software
 
-The following assumes use of the `xtable::xtable()` function to create tables.
-
 - Some but not all of the tables will be tagged correctly by `Autotagging`, the rest will have to be done one by one using the `Reading Order->Table` method. In that case, make sure to select the whole table, including the header and footer lines.
 - The `\mlc{}` latex wrapper which allows multi-line headers is allowed.
 - The wrappers `\textbf{}` and `emph{}` are allowed.
-- The `add.to.row` argument of `xtable()` to place extra headers and horizontal lines in tables is allowed.
+- The `add.to.row` argument of `xtable::xtable()` to place extra headers and horizontal lines in tables is allowed.
 - Greek symbols are allowed.
 - Dashes in between values must have a space on each side (Example: `123,432 - 434,857`).
 - If there is a phrase followed by values in parentheses, the following rules must be followed (Example: `Lognormal(2.1,1.31)`):
