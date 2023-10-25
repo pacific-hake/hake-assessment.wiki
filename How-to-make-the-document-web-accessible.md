@@ -42,7 +42,7 @@
    ```
    ````
 
-## Data syntax that will allow correct table tagging in the Adobe software
+## Improving table tagging in Adobe Acrobat DC Pro
 
 - Some but not all of the tables will be tagged correctly by `Autotagging`,
   the rest will have to be done one by one using the `Reading Order->Table`
