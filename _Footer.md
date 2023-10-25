@@ -1,1 +1,1 @@
-![](https://www.fishbase.de/images/species/Mepro_u0.gif)
+![](https://github.com/pacific-hake/hake-assessment/blob/package-dev/beamer/images/hake-line-drawing.png)
