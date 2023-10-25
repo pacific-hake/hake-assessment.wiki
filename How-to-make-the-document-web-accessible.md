@@ -1,4 +1,4 @@
-## To make the document web accessible, several things need to happen:
+## Guidelines for accessible documents
 > Updated October 25, 2023
 
 1. The document needs to have PNGs for figures instead of EPS files,
