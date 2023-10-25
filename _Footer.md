@@ -1,1 +1,0 @@
-![](https://github.com/pacific-hake/hake-assessment/blob/package-dev/beamer/images/hake-line-drawing.png)
